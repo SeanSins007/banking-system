@@ -1,0 +1,14 @@
+[
+  {
+    "account_id": "121214",
+    "username": "admin",
+    "salt_hex": "cec623ca36452d9636006345fcc53fb3",
+    "hash_hex": "41c8c572bd36539f89dd8b7f6d03c04cc8717928c5be89080016330ac6dfd487",
+    "balance": 0.0,
+    "transactions": [],
+    "failed_attempts": 0,
+    "locked": false,
+    "created_at": "2025-11-10T09:37:53",
+    "is_admin": true
+  }
+]

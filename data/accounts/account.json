@@ -1,0 +1,13 @@
+[
+    {
+        "account_id": "1212",
+        "username": "as",
+        "salt_hex": "673b6fe399b37792af530ce5fbbc5d3e",
+        "hash_hex": "07e6f395d33aea2ce5584e52c6cf973d0dd2a954fe2a0f6cdf40936b0bd63c04",
+        "balance": 0.0,
+        "transactions": [],
+        "failed_attempts": 0,
+        "locked": false,
+        "created_at": "2025-11-10T09:45:02"
+    }
+]
